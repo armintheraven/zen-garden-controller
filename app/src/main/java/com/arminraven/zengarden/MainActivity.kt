@@ -61,7 +61,8 @@ class MainActivity : Activity() {
             textSize = 14f
             textDirection = View.TEXT_DIRECTION_LTR
             gravity = Gravity.CENTER
-            singleLine = true
+            maxLines = 1
+            setHorizontallyScrolling(true)
         }
         content.addView(endpoint, matchWrap())
         connectButton = button("اتصال به ESP32")
